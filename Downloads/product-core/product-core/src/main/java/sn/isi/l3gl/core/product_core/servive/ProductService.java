@@ -16,4 +16,8 @@ public class ProductService {
     public Product createProduct(Product product) {
         return productRepository.save(product);
     }
+
+    public List<Product> listProducts() {
+        return productRepository.findAll();
+    }
 }
